@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musikku</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <h1>♪ Musikku</h1>
+    <nav id="albums"></nav>
+    <label class="upload">
+      <input id="fl" type="file" accept="audio/*" multiple hidden>
+      <span>＋ Tambah lagu</span>
+    </label>
+    <div id="form" class="form" hidden>
+      <input id="art" placeholder="Artis (mis. Mahalini)">
+      <input id="alb" placeholder="Album (mis. Sisa Rasa)">
+      <button id="save">Simpan</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section class="hero">
+      <div id="cover" class="cover">♪</div>
+      <div class="info">
+        <p class="label">Sedang diputar</p>
+        <h2 id="title">Pilih lagu</h2>
+        <p id="sub">—</p>
+      </div>
+    </section>
+
+    <section class="list">
+      <h3 id="listTitle">Semua lagu</h3>
+      <div id="tracks"></div>
+    </section>
+  </main>
+
+  <footer class="player">
+    <div class="seekrow">
+      <span id="cur">0:00</span>
+      <input id="seek" type="range" min="0" max="100" value="0">
+      <span id="dur">0:00</span>
+    </div>
+    <div class="ctrls">
+      <button id="sh" title="Acak">🔀</button>
+      <button id="prev">⏮</button>
+      <button id="pp" class="big">▶</button>
+      <button id="next">⏭</button>
+      <button id="rp" title="Ulangi">🔁</button>
+      <input id="vol" type="range" min="0" max="1" step="0.05" value="1">
+    </div>
+  </footer>
+</div>
+<audio id="au"></audio>
+<script src="script.js"></script>
+</body>
+</html>
